@@ -2,4 +2,4 @@
 An edx-platform plugin which manages notices that must be acknowledged.
 """
 
-__version__ = "0.15.0"
+__version__ = "0.15.1"
